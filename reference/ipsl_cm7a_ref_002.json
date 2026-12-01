@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ipsl_cm7a_ref_002",
+  "type": "reference",
+  "citation": "Dubos, T., Dubey, S., Tort, M., Mittal, R., Meurdesoif, Y., & Hourdin, F. (2015). DYNAMICO-1.0, an icosahedral hydrostatic dynamical core designed for consistency and versatility. Geoscientific Model Development, 8(10), 3131-3150. https://doi.org/10.5194/gmd-8-3131-2015\n",
+  "doi": "https://doi.org/10.5194/gmd-8-3131-2015",
+  "drs_name": "ipsl_cm7a_ref_002"
+}
