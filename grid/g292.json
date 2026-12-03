@@ -1,0 +1,11 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "g292",
+  "type": "grid",
+  "description": "Horizontal grid cell with a plane projection grid type and 4 x 4 km resolution.",
+  "drs_name": "g292",
+  "region": "global",
+  "grid_type": "",
+  "n_cells": null,
+  "grid_mapping": ""
+}
