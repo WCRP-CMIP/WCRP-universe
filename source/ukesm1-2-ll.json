@@ -1,0 +1,52 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "ukesm1-2-ll",
+    "type": "source",
+    "drs_name": "UKESM1-2-LL",
+    "activity_participation": [
+        "CMIP",
+        "TIPMIP"
+    ],
+    "cohort": [
+        "Published"
+    ],
+    "organisation_id": [],
+    "label": "UKESM1-2-LL",
+    "label_extended": "eUKESM1.1-ice-N96ORCA1",
+    "license": {},
+    "model_component": {
+        "aerosol": {
+            "description": "UKCA-GLOMAP-mode",
+            "native_nominal_resolution": "250 km"
+        },
+        "atmos": {
+            "description": "MetUM-HadGEM3-GA7.1 (N96; 192 x 144 longitude/latitude; 85 levels; top level 85 km)",
+            "native_nominal_resolution": "250 km"
+        },
+        "atmosChem": {
+            "description": "UKCA-StratTrop",
+            "native_nominal_resolution": "250 km"
+        },
+        "land": {
+            "description": "JULES-ES-5.1",
+            "native_nominal_resolution": "250 km"
+        },
+        "landIce": {
+            "description": "bisicles-ukesm1-2",
+            "native_nominal_resolution": "none"
+        },
+        "ocean": {
+            "description": "NEMO-3.6 (eORCA1 tripolar primarily 1 deg with meridional refinement down to 1/3 degree in the tropics; 360 x 330 longitude/latitude; 75 levels; top grid cell 0-1 m)",
+            "native_nominal_resolution": "100 km"
+        },
+        "ocnBgchem": {
+            "description": "MEDUSA2",
+            "native_nominal_resolution": "100 km"
+        },
+        "seaIce": {
+            "description": "CICE-HadGEM3-GSI8 (eORCA1 tripolar primarily 1 deg; 360 x 330 longitude/latitude)",
+            "native_nominal_resolution": "100 km"
+        }
+    },
+    "release_year": "2023"
+}
