@@ -1,0 +1,11 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "g291",
+  "type": "grid",
+  "description": "Horizontal grid cell with a quadratic spectral gaussian grid type.",
+  "drs_name": "g291",
+  "region": "global",
+  "grid_type": "quadratic_spectral_gaussian",
+  "n_cells": 18432,
+  "grid_mapping": "latitude_longitude"
+}
