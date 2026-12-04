@@ -1,0 +1,7 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "dd-dba",
+    "type": "activity",
+    "description": "Dynamical downscaling employing dynamic bias adjustment",
+    "drs_name": "DD-DBA"
+}

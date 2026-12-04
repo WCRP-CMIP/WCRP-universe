@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "remo2020-2-3-l27-imove",
+    "type": "source",
+    "drs_name": "REMO2020-2-3-L27-iMOVE",
+    "activity_participation": [
+        "DD"
+    ],
+    "cohort": [
+        "Registered"
+    ],
+    "organisation_id": [],
+    "label": "REMO2020 v2.3 L27 iMOVE",
+    "label_extended": "Regional Climate Model REMO, version 2.3, 27 model levels, hydrostatic configuration with MACv2 aerosol forcing, Fresh-water Lake model (FLake), Town Energy Model v3 (TEB) and interactive Vegetation (iMOVE, static)",
+    "license": {},
+    "model_component": null,
+    "release_year": "2026"
+}

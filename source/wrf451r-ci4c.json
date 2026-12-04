@@ -1,0 +1,19 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wrf451r-ci4c",
+    "type": "source",
+    "drs_name": "WRF451R-CI4C",
+    "activity_participation": [
+        "FPS-URB-RCC",
+        "CPRCM"
+    ],
+    "cohort": [
+        "Registered"
+    ],
+    "organisation_id": [],
+    "label": "WRF v4.5.1-R CI4C",
+    "label_extended": "Weather Research and Forecasting model version 4.5.1, CORDEX WRF Community configuration R, I4C configuration variant",
+    "license": {},
+    "model_component": null,
+    "release_year": "2024"
+}
