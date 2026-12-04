@@ -1,0 +1,14 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "dec",
+    "type": "institution",
+    "drs_name": "DEC",
+    "acronyms": [
+        "DEC"
+    ],
+    "labels": [],
+    "description": "Department of Energy and Climate, Brisbane, Australia",
+    "location": [],
+    "ror": "",
+    "urls": []
+}

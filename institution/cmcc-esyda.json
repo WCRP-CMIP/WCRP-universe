@@ -1,0 +1,27 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "cmcc-esyda",
+    "type": "institution",
+    "drs_name": "CMCC-ESYDA",
+    "acronyms": [
+        "CMCC"
+    ],
+    "labels": [
+        "CMCC Foundation",
+        "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
+        "Euro-Mediterranean Center for Climate Change"
+    ],
+    "description": "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
+    "location": [
+        {
+            "city": "Lecce",
+            "country": "Italy",
+            "lat": 40.35481,
+            "lon": 18.17244
+        }
+    ],
+    "ror": "01tf11a61",
+    "urls": [
+        "https://www.cmcc.it"
+    ]
+}

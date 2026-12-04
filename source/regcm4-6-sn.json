@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "regcm4-6-sn",
+    "type": "source",
+    "drs_name": "RegCM4-6-SN",
+    "activity_participation": [
+        "DD"
+    ],
+    "cohort": [
+        "Registered"
+    ],
+    "organisation_id": [],
+    "label": "RegCM4-6-SN",
+    "label_extended": "RegCM 4.6.1 with CLM4.5 and spectral nudging, UNIST configuration",
+    "license": {},
+    "model_component": null,
+    "release_year": "2021"
+}

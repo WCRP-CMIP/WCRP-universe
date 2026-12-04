@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "canrcm5-sbcr-sn",
+    "type": "source",
+    "drs_name": "CanRCM5-SBCR-SN",
+    "activity_participation": [
+        "DD-DBA"
+    ],
+    "cohort": [
+        "Registered"
+    ],
+    "organisation_id": [],
+    "label": "CanRCM5-SBCR-SN",
+    "label_extended": "Canadian Regional Climate Model version 5 with Systematic Bias Correction with Runtime correction of driving data",
+    "license": {},
+    "model_component": null,
+    "release_year": "2026"
+}
