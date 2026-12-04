@@ -10,10 +10,16 @@
     "cohort": [
         "Published"
     ],
-    "organisation_id": [],
+    "organisation_id": [
+        "miroc"
+    ],
     "label": "MIROC4m",
     "label_extended": "MIROC4m",
-    "license": {},
+    "license": {
+        "id": "CC BY 4.0",
+        "exceptions-contact": null,
+        "source-specific-info": ""
+    },
     "model_component": {
         "aerosol": {
             "description": "none",
