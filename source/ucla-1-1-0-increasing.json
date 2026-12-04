@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "ucla-1-1-0-increasing",
+    "type": "source",
+    "drs_name": "UCLA-1-1-0-increasing",
+    "activity_participation": [
+        "input4mips"
+    ],
+    "cohort": [],
+    "organisation_id": [
+        "ucla"
+    ],
+    "label": "",
+    "label_extended": "",
+    "license": {},
+    "model_component": null,
+    "release_year": null
+}

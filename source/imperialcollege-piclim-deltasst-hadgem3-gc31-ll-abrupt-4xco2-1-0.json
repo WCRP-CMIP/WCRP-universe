@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "imperialcollege-piclim-deltasst-hadgem3-gc31-ll-abrupt-4xco2-1-0",
+    "type": "source",
+    "drs_name": "ImperialCollege-piClim-deltaSST-HadGEM3-GC31-LL-abrupt-4xCO2-1-0",
+    "activity_participation": [
+        "input4mips"
+    ],
+    "cohort": [],
+    "organisation_id": [
+        "imperialcollege"
+    ],
+    "label": "",
+    "label_extended": "",
+    "license": {},
+    "model_component": null,
+    "release_year": null
+}
