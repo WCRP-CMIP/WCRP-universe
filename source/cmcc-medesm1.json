@@ -1,0 +1,18 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "cmcc-medesm1",
+    "type": "source",
+    "drs_name": "CMCC-MedESM1",
+    "activity_participation": [
+        "DD"
+    ],
+    "cohort": [
+        "Registered"
+    ],
+    "organisation_id": [],
+    "label": "CMCC-MedESM version 1",
+    "label_extended": "Version 1 of the regional Earth system model (MedESM1) of the Euro-Mediterranean Center on Climate Change (CMCC Foundation)",
+    "license": {},
+    "model_component": null,
+    "release_year": "2027"
+}
