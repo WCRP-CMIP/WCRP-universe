@@ -2,16 +2,17 @@ schema_version: '1'
 project:
   id: universe
   name: WCRP Universe Controlled Vocabulary
-cv_version: 3.4.11
-universe_version: 3.4.11
+cv_version: 3.4.12
+universe_version: 3.4.12
 esgvoc:
   min_version: 7.1.0
 release_notes: |
-  - activity: 1 modified
-  - data_coordinate: 4 modified
-  - experiment: 22 added, 2 modified
-  - formula_term: 2 added, 2 modified
-  - known_branded_variable: 1 added
-  - model: 2 modified
-  - model_level_coordinate: 3 modified
-  - reference: 3 added, 1 modified
+  - activity: 1 added
+  - experiment: 1 modified
+  - grid: 8 added
+  - institution: 2 added
+  - model: 1 added
+  - organisation: 1 added, 1 modified
+  - reference: 2 added
+  - region: 30 modified
+  - source: 48 added, 1 modified
