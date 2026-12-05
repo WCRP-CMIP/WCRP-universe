@@ -1,0 +1,27 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "uliege",
+    "type": "institution",
+    "drs_name": "ULiege",
+    "acronyms": [
+        "ULiege"
+    ],
+    "labels": [
+        "ULi\\`ege",
+        "Universiteit van Luik",
+        "University of Li\\`ege"
+    ],
+    "description": "University of Li\\`ege",
+    "location": [
+        {
+            "city": "Li\\`ege",
+            "country": "Belgium",
+            "lat": 50.63373,
+            "lon": 5.56749
+        }
+    ],
+    "ror": "00afp2z80",
+    "urls": [
+        "https://www.uliege.be"
+    ]
+}
