@@ -1,0 +1,10 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "uliege",
+    "type": "organisation",
+    "drs_name": "ULiege",
+    "members": [
+        "uliege"
+    ],
+    "description": "Department of Geography, University of Liege, Liege, Belgium"
+}
