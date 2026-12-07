@@ -9,7 +9,9 @@
     "cohort": [
         "Registered"
     ],
-    "organisation_id": [],
+    "organisation_id": [
+        "uliege"
+    ],
     "label": "MAR v3.13",
     "label_extended": "The ULiege Regional Climate Model MAR, version 3.13",
     "license": {},
