@@ -1,0 +1,10 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "cordex_cmip7_aft",
+  "end": null,
+  "name": "CORDEX",
+  "start": 2025,
+  "url": "https://wcrp-cmip.org/CORDEX",
+  "type": "mip_era",
+  "drs_name": "CORDEX-CMIP7-AFT"
+}
