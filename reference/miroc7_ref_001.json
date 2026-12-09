@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "miroc7_ref_001",
+  "type": "reference",
+  "citation": "See https://paper.under.review",
+  "doi": "N/A",
+  "drs_name": "miroc7_ref_001"
+}
