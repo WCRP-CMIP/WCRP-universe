@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "miroc7_ref_002",
+  "type": "reference",
+  "citation": "Tatebe, H., Ogura, T., Nitta, T., Komuro, Y., Ogochi, K., Takemura, T., Sudo, K., Sekiguchi, M., Abe, M., Saito, F., Chikira, M., Watanabe, S., Mori, M., Hirota, N., Kawatani, Y., Mochizuki, T., Yoshimura, K., Takata, K., O'ishi, R., et al. (2019). Description and basic evaluation of simulated mean state, internal variability, and climate sensitivity in MIROC6. Geoscientific Model Development, 12(7), 2727-2765. https://doi.org/10.5194/gmd-12-2727-2019\n",
+  "doi": "https://doi.org/10.5194/gmd-12-2727-2019",
+  "drs_name": "miroc7_ref_002"
+}
