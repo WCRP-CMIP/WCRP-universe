@@ -3,7 +3,10 @@
     "id": "bcc",
     "type": "institution",
     "drs_name": "BCC",
-    "acronyms": [],
+    "acronyms": [
+        "BCC",
+        "Beijing Climate Center"
+    ],
     "labels": [
         "Beijing Climate Center",
         "国家气候中心"
@@ -19,6 +22,7 @@
     ],
     "ror": "03kb2jw75",
     "urls": [
+        "https://bcc.ncc-cma.net/",
         "http://bcc.ncc-cma.net"
     ]
 }
