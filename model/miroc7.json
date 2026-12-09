@@ -1,0 +1,21 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "miroc7",
+  "type": "model",
+  "name": "",
+  "family": null,
+  "dynamic_components": [],
+  "prescribed_components": [],
+  "omitted_components": [],
+  "description": "MIROC7 is the latest version of the MIROC climate model, developed by a Japanese research collaboration building on previous versions, including MIROC6 (Tatebe et al., 2019). It comprises atmosphere, aerosol, ocean, sea-ice, and land-surface components. Sea-ice processes are embedded within the ocean component. River runoff from the land-surface component is supplied to the ocean component. Atmospheric chemistry and land ice are prescribed, and ocean biogeochemistry is not included.",
+  "calendar": [],
+  "release_year": null,
+  "references": [
+    "miroc7_ref_001",
+    "miroc7_ref_002"
+  ],
+  "model_components": [],
+  "embedded_components": [],
+  "coupled_components": [],
+  "drs_name": "MIROC7"
+}
