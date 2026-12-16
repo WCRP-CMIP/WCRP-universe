@@ -1,0 +1,22 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "nuist_esm4",
+  "type": "model",
+  "name": "",
+  "family": null,
+  "dynamic_components": [],
+  "prescribed_components": [],
+  "omitted_components": [],
+  "description": "NUIST-ESM4 is a global coupled climate model developed at Nanjing University of Information Science and Technology (NUIST) within the NESM model family (Cao et al., 2018). It dynamically couples four Earth-system domains: atmosphere, land surface and subsurface, ocean, and sea ice.  1. Dynamic components - Atmosphere (ECHAM6.3-NESM): Based on ECHAM v6.3.02 with a T63 spectral dynamical core on a 192 x 96 quadratic spectral Gaussian horizontal grid and 47 hybrid sigma-pressure vertical levels. - Land Surface and Subsurface (JSBACH3.1-NESM): Based on JSBACH v3.1 and coupled inline to ECHAM6.3-NESM on the T63 Gaussian horizontal grid, simulating land-atmosphere exchanges across 11 subgrid land-cover tiles and a 5-layer soil scheme. - Ocean (NEMO5.0-NESM): Based on NEMO v5.0 on the global tripolar ORCA1 Arakawa-C horizontal grid (~1.0 degree nominal resolution) with 46 vertical depth levels, using the third-order Runge-Kutta (RK3) time-stepping scheme and a nonlinear free surface. - Sea Ice (CICE6.0-NESM): Based on CICE v6.0 (with Icepack v1.1 column physics) on the 320 x 384 displaced-pole Arakawa-B horizontal grid (gx1v6) with a 5-layer thermodynamic vertical grid (1 snow layer and 4 ice layers) and elastic-viscous-plastic (EVP) rheology.  2. Prescribed components - Aerosol: Interactive aerosols are not simulated and are prescribed. - Atmospheric Chemistry: Interactive atmospheric chemistry is not simulated and is prescribed.  3. Omitted components - Land Ice: Dynamic land ice is omitted (glaciers are represented only as a land-cover tile within JSBACH3.1-NESM). - Ocean Biogeochemistry: Interactive ocean biogeochemistry is omitted.",
+  "calendar": [],
+  "release_year": null,
+  "references": [
+    "nuist_esm4_ref_001",
+    "nuist_esm4_ref_002",
+    "nuist_esm4_ref_003"
+  ],
+  "model_components": [],
+  "embedded_components": [],
+  "coupled_components": [],
+  "drs_name": "NUIST-ESM4"
+}
