@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "nuist_esm4_ref_001",
+  "type": "reference",
+  "citation": "Cao, J., Wang, B., Yang, Y.-M., Ma, L., Li, J., Sun, B., Bao, Y., He, J., Zhou, X., & Wu, L. (2018). The NUIST Earth System Model (NESM) version 3:  description and preliminary evaluation. Geoscientific Model Development, 11(7), 2975-2993. https://doi.org/10.5194/gmd-11-2975-2018\n",
+  "doi": "https://doi.org/10.5194/gmd-11-2975-2018",
+  "drs_name": "nuist_esm4_ref_001"
+}
