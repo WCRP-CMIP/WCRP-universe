@@ -1,0 +1,20 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip-1pctco2-ctrl",
+    "type": "experiment",
+    "description": "Land-only control simulation for the WIEMIP 1pctCO2 experiments, used to diagnose drift. Atmospheric carbon dioxide is held at 280 ppm and the model is driven by a stable (recycled, pre-industrial) climate, derived from CRUJRA Land use, nitrogen deposition and all other forcings are held at 1850 values, with wood harvest disabled.",
+    "drs_name": "wiemip-1pctCO2-ctrl",
+    "start_timestamp": null,
+    "end_timestamp": null,
+    "activity": "wiemip",
+    "additional_allowed_model_components": [],
+    "branch_information": "Branch from the end of a land-only spin-up with 280 ppm carbon dioxide, stable climate and 1850 land use",
+    "min_ensemble_size": 1,
+    "parent_activity": null,
+    "parent_experiment": null,
+    "parent_mip_era": null,
+    "required_model_components": [
+        "land"
+    ],
+    "tier": 1
+}

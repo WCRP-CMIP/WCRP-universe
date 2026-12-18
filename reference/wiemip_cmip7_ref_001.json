@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip_cmip7_ref_001",
+    "type": "reference",
+    "drs_name": "wiemip_cmip7_ref_001",
+    "citation": "See https://www.sparkclimate.org/warming-induced-emissions/wie-mip",
+    "doi": "N/A"
+}

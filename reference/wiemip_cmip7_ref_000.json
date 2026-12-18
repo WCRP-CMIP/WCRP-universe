@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip_cmip7_ref_000",
+    "type": "reference",
+    "drs_name": "wiemip_cmip7_ref_000",
+    "citation": "See https://wiemip.github.io/",
+    "doi": "N/A"
+}

@@ -1,0 +1,20 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip-hist",
+    "type": "experiment",
+    "description": "Land-only historical simulation with land use and nitrogen fertilisation held at 2023 values (unlike `land-hist`, in which land use varies). Driven by CRUJRA-based climate. Atmospheric carbon dioxide, nitrogen deposition, population and ozone vary through time.",
+    "drs_name": "wiemip-hist",
+    "start_timestamp": "1850-01-01",
+    "end_timestamp": "2023-12-31",
+    "activity": "wiemip",
+    "additional_allowed_model_components": [],
+    "branch_information": "Branch from the end of a land-only spin-up with 1850 carbon dioxide, recycled 1850-1869 climate forcing and 2023 land use",
+    "min_ensemble_size": 1,
+    "parent_activity": null,
+    "parent_experiment": null,
+    "parent_mip_era": null,
+    "required_model_components": [
+        "land"
+    ],
+    "tier": 1
+}

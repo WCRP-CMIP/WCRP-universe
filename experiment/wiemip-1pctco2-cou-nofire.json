@@ -1,0 +1,20 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip-1pctco2-cou-nofire",
+    "type": "experiment",
+    "description": "Same as `wiemip-1pctCO2-cou`, except with fire turned off in the land model. Used to quantify the impact of the process on the land carbon feedback factors.",
+    "drs_name": "wiemip-1pctCO2-cou-nofire",
+    "start_timestamp": null,
+    "end_timestamp": null,
+    "activity": "wiemip",
+    "additional_allowed_model_components": [],
+    "branch_information": "Branch from the end of a land-only spin-up with fire turned off (or the spin-up used for `wiemip-1pctCO2-cou`, if the model is already in steady state with the process turned off)",
+    "min_ensemble_size": 1,
+    "parent_activity": null,
+    "parent_experiment": null,
+    "parent_mip_era": null,
+    "required_model_components": [
+        "land"
+    ],
+    "tier": 1
+}

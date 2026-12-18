@@ -1,0 +1,20 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip-hist-ctrl",
+    "type": "experiment",
+    "description": "Control simulation for `wiemip-hist`, used to diagnose drift. Land use and nitrogen fertilisation are held at 2023 values, all other forcings (including atmospheric carbon dioxide) are held at 1850 values and the climate is recycled from the first 20 years of the `wiemip-hist` climate forcing.",
+    "drs_name": "wiemip-hist-ctrl",
+    "start_timestamp": "1850-01-01",
+    "end_timestamp": "2023-12-31",
+    "activity": "wiemip",
+    "additional_allowed_model_components": [],
+    "branch_information": "Branch from the end of a land-only spin-up with 1850 carbon dioxide, recycled 1850-1869 climate forcing and 2023 land use",
+    "min_ensemble_size": 1,
+    "parent_activity": null,
+    "parent_experiment": null,
+    "parent_mip_era": null,
+    "required_model_components": [
+        "land"
+    ],
+    "tier": 1
+}
