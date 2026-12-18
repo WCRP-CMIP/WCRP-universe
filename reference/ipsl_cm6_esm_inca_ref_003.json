@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ipsl_cm6_esm_inca_ref_003",
+  "type": "reference",
+  "citation": "Hauglustaine, D. A., Balkanski, Y., & Schulz, M. (2014). A global model simulation of present and future nitrate aerosols and their direct radiative forcing of climate. Atmospheric Chemistry and Physics, 14(20), 11031-11063. https://doi.org/10.5194/acp-14-11031-2014\n",
+  "doi": "https://doi.org/10.5194/acp-14-11031-2014",
+  "drs_name": "ipsl_cm6_esm_inca_ref_003"
+}
