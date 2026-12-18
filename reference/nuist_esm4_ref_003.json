@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "nuist_esm4_ref_003",
+  "type": "reference",
+  "citation": "Hunke, E., Allard, R., Bailey, D., Blain, P., Craig, T., Damsgaard, A., Dupont, F., DuVivier, A., Grumbine, R., Holland, M., Jeffery, N., Jean-Francois Lemieux, Roberts, A., Turner, M., &amp; Winton, M. (2018). <i>CICE Consortium/CICE Version 6.0.0</i> (Version CICE6.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/ZENODO.1893041",
+  "doi": "https://doi.org/10.5281/zenodo.1893041",
+  "drs_name": "nuist_esm4_ref_003"
+}

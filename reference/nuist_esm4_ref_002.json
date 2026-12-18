@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "nuist_esm4_ref_002",
+  "type": "reference",
+  "citation": "Gurvan Madec, Mike Bell, Rachid Benshila, Adam Blaker, Romain Boudrall\\'e-Badie, Cl\\'ement Bricaud, Diego Bruciaferri, Davi Carneiro, Miguel Castrillo, Daley Calvert, J\\'er\\^omeme Chanut, Emanuela Clementi, Andrew Coward, Casimir de Lavergne, Srdan Dobricic, Italo Epicoco, Christian \\'Eth\\'e, Emma Fiedler, David Ford, ... Chris Wilson. (2024). NEMO Ocean Engine Reference Manual. <i>Zenodo</i>. https://doi.org/10.5281/ZENODO.14515373",
+  "doi": "https://doi.org/10.5281/zenodo.14515373",
+  "drs_name": "nuist_esm4_ref_002"
+}
