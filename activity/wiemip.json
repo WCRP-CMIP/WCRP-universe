@@ -1,0 +1,7 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "wiemip",
+    "type": "activity",
+    "description": "Warming-Induced Emissions Model Intercomparison Project: understanding how Earth system processes affected by warming (including fire, wetlands, nitrogen cycling, permafrost and vegetation demography) feed back on land greenhouse gas emissions, using offline land models driven by idealized and future scenarios.",
+    "drs_name": "WIEMIP"
+}
