@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ipsl_cm6_esm_inca_ref_004",
+  "type": "reference",
+  "citation": "Lurton, T., Balkanski, Y., Bastrikov, V., Bekki, S., Bopp, L., Braconnot, P., Brockmann, P., Cadule, P., Contoux, C., Cozic, A., Cugnet, D., Dufresne, J.-L., \\'Eth\\'e, C., Foujols, M.-A., Ghattas, J., Hauglustaine, D., Hu, R.-M., Kageyama, M., Khodri, M., et al. (2020). Implementation of the CMIP6 Forcing Data in the IPSL-CM6A-LR Model. Journal of Advances in Modeling Earth Systems, 12(4). Portico. https://doi.org/10.1029/2019ms001940\n",
+  "doi": "https://doi.org/10.1029/2019MS001940",
+  "drs_name": "ipsl_cm6_esm_inca_ref_004"
+}

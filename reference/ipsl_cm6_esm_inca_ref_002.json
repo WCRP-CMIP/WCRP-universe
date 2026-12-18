@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "ipsl_cm6_esm_inca_ref_002",
+  "type": "reference",
+  "citation": "Hauglustaine, D. A., Hourdin, F., Jourdain, L., Filiberti, M.-A., Walters, S., Lamarque, J.-F., & Holland, E. A. (2004). Interactive chemistry in the Laboratoire de M\\'et\\'eorologie Dynamique general circulation model: Description and background tropospheric chemistry evaluation. Journal of Geophysical Research: Atmospheres, 109(D4). Portico. https://doi.org/10.1029/2003jd003957\n",
+  "doi": "https://doi.org/10.1029/2003JD003957",
+  "drs_name": "ipsl_cm6_esm_inca_ref_002"
+}
