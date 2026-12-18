@@ -1,0 +1,8 @@
+{
+  "@context": "000_context.jsonld",
+  "id": "cmcc_esm3_ref_001",
+  "type": "reference",
+  "citation": "See https://paper.under.review",
+  "doi": "N/A",
+  "drs_name": "cmcc_esm3_ref_001"
+}
